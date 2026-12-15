@@ -1,0 +1,15 @@
+.DS_Store
+/build/
+*.dSYM/
+*.o
+# Generated settings, installation receipts, and private backups
+connections.plist
+installation.plist
+local.mx-wheel.plist
+local.mx-wheel.plist.disabled
+before.plist
+MX-only backup/
+All-mice backup.*/
+
+/mx-wheel
+/wheel-tests
